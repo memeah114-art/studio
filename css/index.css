@@ -1,0 +1,299 @@
+:root {
+    --primary-glow: #ffc800;
+    --accent-cyan: #00f2fe;
+    --accent-purple: #7f00ff;
+    --bg-dark: #0f1117;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: #f8fafc; 
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+
+p {
+    color: #cbd5e1 !important; 
+    font-size: 0.98rem;
+    font-weight: 400;
+    opacity: 1 !important;
+}
+
+/* Navbar Styling */
+#mainNav {
+    background-color: rgba(15, 17, 23, 0.85) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#mainNav .nav-link {
+    color: #ffffff !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#mainNav .nav-link.active,
+#mainNav .nav-link:hover {
+    color: var(--primary-glow) !important;
+    text-shadow: 0 0 10px rgba(255, 200, 0, 0.4);
+}
+
+/* Custom Header Styling */
+header.masthead {
+    padding-top: 18rem;
+    padding-bottom: 16rem;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(rgba(15, 17, 23, 0.8), rgba(15, 17, 23, 0.95)), url("../assets/header-bg.jpg") center/cover no-repeat;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    position: relative;
+}
+
+.masthead-subheading {
+    font-size: 1.8rem;
+    font-style: italic;
+    color: #94a3b8 !important; 
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+    opacity: 0.95;
+}
+
+.masthead-heading {
+    font-size: 3.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff !important;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+/* Neon Glow Action Button */
+.btn-glow-hero {
+    background: linear-gradient(135deg, var(--primary-glow), #ff9900);
+    color: #0f1117 !important;
+    border: none;
+    border-radius: 50px;
+    padding: 16px 45px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    box-shadow: 0 0 20px rgba(255, 200, 0, 0.4);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: inline-block;
+    text-decoration: none;
+}
+
+.btn-glow-hero:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 0 35px rgba(255, 200, 0, 0.8);
+    background: linear-gradient(135deg, #ff9900, var(--primary-glow));
+}
+
+/* Highlights Bar */
+.highlights-bar {
+    background: rgba(255, 255, 255, 0.02);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 30px 0;
+}
+
+.highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+    color: #f1f5f9;
+}
+
+.highlight-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    background: rgba(255, 200, 0, 0.1);
+    border: 1px solid rgba(255, 200, 0, 0.3);
+    color: var(--primary-glow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+}
+
+/* Glassmorphism Feature Cards */
+.intro-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 35px 25px;
+    backdrop-filter: blur(10px);
+    transition: all 0.4s ease;
+    height: 100%;
+}
+
+.intro-card h3,
+.intro-card h4 {
+    color: #ffffff !important;
+    font-weight: 700;
+}
+
+.intro-card p {
+    color: #cbd5e1 !important; 
+    line-height: 1.6;
+}
+
+.intro-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(0, 242, 254, 0.4);
+    box-shadow: 0 10px 30px rgba(0, 242, 254, 0.15);
+}
+
+
+.cta-box {
+    background: linear-gradient(135deg, rgba(127, 0, 255, 0.15), rgba(0, 242, 254, 0.15));
+    border: 1px solid rgba(0, 242, 254, 0.3);
+    border-radius: 25px;
+    padding: 50px 30px;
+    backdrop-filter: blur(10px);
+}
+
+.cta-box p {
+    color: #e2e8f0 !important;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer {
+  background-color: #17202a; /* Dark navy background like the screenshot */
+  color: #a0aec0;
+  padding: 80px 0 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1.5fr; /* Matches the layout ratio */
+  gap: 40px;
+}
+
+/* Brand Column */
+.footer-logo {
+  color: #ffffff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer-logo span {
+  color: #ff6b4a; /* Highlight accent color */
+}
+
+.brand-desc {
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+  color: #cbd5e1;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-links a {
+  width: 38px;
+  height: 38px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  background-color: #ff6b4a;
+  transform: translateY(-3px);
+}
+
+/* Column Titles */
+.col-title {
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 22px;
+}
+
+/* Link Lists */
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #a0aec0;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+/* Contact Info Column */
+.contact-info {
+  list-style: none;
+}
+
+.contact-info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+.contact-info i {
+  color: #ff6b4a;
+  margin-top: 4px;
+}
+
+/* Bottom Copyright Bar */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 60px auto 0;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* Responsive Layout */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}

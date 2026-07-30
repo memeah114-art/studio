@@ -1,0 +1,25 @@
+
+            :root {
+                --primary-glow: #ffc800;
+                --accent-cyan: #00f2fe;
+                --accent-purple: #7f00ff;
+                --bg-dark: #0f1117;
+            }
+
+            body {
+                background-color: var(--bg-dark);
+                color: #e2e8f0;
+                overflow-x: hidden;
+            }
+
+            /* Navbar Styling */
+            #mainNav {
+                background-color: rgba(15, 17, 23, 0.85) !important;
+                backdrop-filter: blur(12px);
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            #mainNav .nav-link {
+                color: #fff !important;
+                font-weight: 600;
+                transition: all 0.3s ease;
+            }
